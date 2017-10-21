@@ -2,12 +2,16 @@
 
 ***
 
-Hier kannst du dir Befehle von Iuvat ansehen und neue Funktionen entdecken.
- In der Sidebar kannst du die Seiten wechseln und die Themen durchsuchen.
-
+* Hier kannst du dir Befehle von Iuvat ansehen und neue Funktionen entdecken.    
+* In der Sidebar kannst du die Seiten wechseln und die Themen durchsuchen.
+   
+   
+   
 ***
+   
+   
+   
+### **Links:**
 
-**Links:**
-
-Minecraft Server: iuvaten.de
-Discord: https://discord.me/iuvat
+**Minecraft Server:** iuvaten.de   
+**Discord:** https://discord.me/iuvat
